@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Sat Nov 14 14:54:44 2026 as: /usr/lib/nmap/nmap -&#45;privileged -p22,80 -sV -sC -T4 -Pn -oA 10.129.203.190 10.129.203.190 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -&#45;privileged -p22,80 -sV -sC -T4 -Pn -oA 10.129.203.190 10.129.203.190" start="1794686084" startstr="Sat Nov 14 14:54:44 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="2" services="22,80"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1794686085" endtime="1794686094"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="10.129.203.190" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="62"/><service name="ssh" product="OpenSSH" version="10.6" extrainfo="protocol 2.0" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:10.6</cpe></service></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="63"/><service name="http" product="nginx" version="1.24.0" extrainfo="Ubuntu" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx:1.24.0</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service><script id="http-title" output="Site doesn&apos;t have a title (text/html; charset=utf-8)."></script><script id="http-auth" output="&#xa;HTTP/1.1 401 UNAUTHORIZED&#xd;&#xa;  Basic realm=Zentara&#xa;"><table>
+<table key="params">
+<elem key="realm">Zentara</elem>
+</table>
+<elem key="scheme">Basic</elem>
+</table>
+</script><script id="http-server-header" output="nginx/1.24.0 (Ubuntu)"><elem>nginx/1.24.0 (Ubuntu)</elem>
+</script></port>
+</ports>
+<times srtt="74237" rttvar="55692" to="297005"/>
+</host>
+<runstats><finished time="1794686094" timestr="Sat Nov 14 14:54:54 2026" summary="Nmap done at Sat Nov 14 14:54:54 2026; 1 IP address (1 host up) scanned in 9.43 seconds" elapsed="9.43" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

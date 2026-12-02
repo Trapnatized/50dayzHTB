@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Sat Nov 14 14:54:44 2026 as: /usr/lib/nmap/nmap --privileged -p22,80 -sV -sC -T4 -Pn -oA 10.129.203.190 10.129.203.190
+Host: 10.129.203.190 ()	Status: Up
+Host: 10.129.203.190 ()	Ports: 22/open/tcp//ssh//OpenSSH 10.6 (protocol 2.0)/, 80/open/tcp//http//nginx 1.24.0 (Ubuntu)/
+# Nmap done at Sat Nov 14 14:54:54 2026 -- 1 IP address (1 host up) scanned in 9.43 seconds
